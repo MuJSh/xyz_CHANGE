@@ -1,0 +1,9 @@
+{%- assign publication = include.publication -%}
+{%- if publication.title and publication.title != "" and publication.url and publication.url != "" -%}
+  {%- capture title_link -%}
+    <a class="publication-title" href="{{ publication.url | escape }}">{{ publication.title | escape }}</a>
+  {%- endcapture -%}
+  {{- publication.citation | replace_first: publication.title, title_link -}}
+{%- else -%}
+  {{- publication.citation -}}
+{%- endif -%}
