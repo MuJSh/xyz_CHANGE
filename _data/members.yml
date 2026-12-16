@@ -38,7 +38,8 @@ current:
     affiliation: "Shandong University"
     email: "jingjingma@sdu.edu.cn"
     initials: "JM"
-    photo: ""
+    photo: "/assets/img/members/jingjing-ma.jpg"
+    photo_position: "center top"
     profile: ""
 
   - name: "Zhuyi Wang | 王竹依"

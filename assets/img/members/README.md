@@ -6,6 +6,7 @@ Current filenames used by the website:
 
 - Yuqiangzhang.jpg
 - linli.jpg
+- jingjing-ma.jpg
 - zhuyiwang.jpg
 - binluo.jpg
 - gzq.jpg
