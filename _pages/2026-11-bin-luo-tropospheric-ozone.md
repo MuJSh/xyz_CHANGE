@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "How Southeast Asian emissions changed ozone across the tropics"
+title: "Bin Luo publishes a new paper in National Science Review"
 permalink: /news/2026-11-bin-luo-tropospheric-ozone/
 ---
 

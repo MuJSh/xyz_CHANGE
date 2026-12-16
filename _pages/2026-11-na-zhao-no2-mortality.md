@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Deaths linked to NO₂ exposure rose in South Asia and fell in high-income countries"
+title: "Na Zhao publishes a new paper in Environmental Health Perspectives"
 permalink: /news/2026-11-na-zhao-no2-mortality/
 ---
 
