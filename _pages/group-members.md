@@ -62,11 +62,15 @@ permalink: /group-members/
     {% endcase %}
     <div class="card member-card current-member-card">
       {% if member_photo and member_photo != "" %}
+        {% if member.link_photo and member.profile != "" %}
+          <a href="{{ member.profile }}" style="justify-self: start; line-height: 0;">
+        {% endif %}
         {% if member_photo contains '://' %}
           <img class="member-photo" src="{{ member_photo }}" alt="{{ member.name }}">
         {% else %}
           <img class="member-photo" src="{{ member_photo | relative_url }}" alt="{{ member.name }}"{% if member.photo_position %} style="object-position: {{ member.photo_position | escape }};"{% endif %}>
         {% endif %}
+        {% if member.link_photo and member.profile != "" %}</a>{% endif %}
       {% else %}
         <div class="avatar">{{ member.initials }}</div>
       {% endif %}
