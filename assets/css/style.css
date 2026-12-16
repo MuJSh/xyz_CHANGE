@@ -37,12 +37,31 @@ a:hover {
   margin: 0 auto;
 }
 
-.site-main img:not(.member-photo):not(.profile-photo):not(.home-cover-photo):not(.home-profile-photo) {
+.site-main img:not(.member-photo):not(.profile-photo):not(.home-cover-photo):not(.home-profile-photo):not(.news-figure img) {
   display: block;
   max-width: min(100%, 760px);
   height: auto;
   margin: 18px auto;
   border-radius: 12px;
+}
+
+.news-figure {
+  max-width: 960px;
+  margin: 2rem auto;
+}
+
+.news-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+
+.news-figure figcaption {
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.55;
 }
 
 .site-header {
