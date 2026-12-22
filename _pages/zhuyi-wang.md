@@ -24,6 +24,7 @@ permalink: /members/zhuyi-wang/
 
 ## Publications (selected)
 
+- Wang, Z.; Zhang, Y.; Faluvegi, G.; Zhang, Q.; Winiwarter, W.; Luo, B.; Shindell, D. Efficient nitrogen management as a win-win strategy for air quality, health, and climate. *npj Climate and Atmospheric Science*, 2026, 9, 246. <https://doi.org/10.1038/s41612-026-01511-8>
 - Wang, Z.; Fan, B.; Yu, D.; Fan, Y.; An, D.; Pan, S. Monitoring the Spatio-Temporal Distribution of Ulva prolifera in the Yellow Sea based on satellite remote sensing. Remote Sensing, 2023, 15, 157.
 
 ## Related Links
