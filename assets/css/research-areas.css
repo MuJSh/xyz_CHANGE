@@ -355,6 +355,11 @@
   border: 1px solid #dce7f1;
 }
 
+.member-photo-link {
+  justify-self: start;
+  line-height: 0;
+}
+
 .pi-member-card .member-photo {
   width: 120px;
   height: 120px;

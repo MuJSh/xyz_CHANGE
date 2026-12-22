@@ -30,7 +30,6 @@ current:
     photo: "/assets/img/members/jingjing-ma.jpg"
     photo_position: "center top"
     profile: "https://mujsh.github.io/xyz_CHANGE/members/jingjing-ma/"
-    link_photo: true
 
   - name: "Zhuyi Wang | 王竹依"
     role: "PhD Student"
