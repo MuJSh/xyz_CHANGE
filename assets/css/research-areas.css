@@ -327,7 +327,7 @@
 }
 
 .members-card-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
 }
 
 .alumni-card-grid {
@@ -360,9 +360,9 @@
 }
 
 .current-member-card {
-  min-height: 156px;
-  padding: 20px;
-  align-items: start;
+  padding: 16px 20px;
+  align-items: center;
+  overflow-wrap: anywhere;
 }
 
 .alumni-card {
@@ -456,13 +456,6 @@
   flex: 1 1 auto;
   height: 1px;
   background: linear-gradient(90deg, #d8e3ed 0%, rgba(216, 227, 237, 0) 100%);
-}
-
-@media (max-width: 900px) {
-  .members-card-grid,
-  .alumni-card-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 780px) {
