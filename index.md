@@ -7,11 +7,10 @@ permalink: /
 <section class="home-layout">
   <aside class="home-sidebar card">
     <img class="home-profile-photo" src="{{ '/assets/img/members/Yuqiangzhang.jpg' | relative_url }}" alt="Yuqiang Zhang">
-    <h1>Yuqiang Zhang</h1>
+    <h1><a href="{{ '/members/yuqiang-zhang/' | relative_url }}">Yuqiang Zhang</a></h1>
     <p class="profile-title">Professor</p>
     <p class="meta">Environment Research Institute<br>Shandong University</p>
     <p><a href="mailto:Yuqiang.Zhang@sdu.edu.cn">Yuqiang.Zhang@sdu.edu.cn</a></p>
-    <p><a href="{{ '/members/yuqiang-zhang/' | relative_url }}">Full profile</a></p>
   </aside>
 
   <main class="home-main">
