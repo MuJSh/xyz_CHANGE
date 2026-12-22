@@ -8,7 +8,8 @@ permalink: /members/lin-li/
   <img class="profile-photo" src="{{ '/assets/img/members/linli.jpg' | relative_url }}" alt="Lin Li">
   <div>
     <h1>Lin Li</h1>
-    <p class="profile-title">Postdoctoral Fellow</p>
+    <p class="profile-title">Postdoctoral Fellow in CHANGE, 2022-2026</p>
+    <p class="meta">Now:</p>
     <p><a href="mailto:linli@sdu.edu.cn">linli@sdu.edu.cn</a></p>
   </div>
 </div>

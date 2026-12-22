@@ -53,7 +53,6 @@ permalink: /group-members/
   {% for member in site.data.members.current %}
     {% assign member_photo = member.photo %}
     {% case member.profile %}
-      {% when "https://mujsh.github.io/xyz_CHANGE/members/lin-li/" %}{% assign member_photo = "/assets/img/members/linli.jpg" %}
       {% when "https://mujsh.github.io/xyz_CHANGE/members/zhuyi-wang/" %}{% assign member_photo = "/assets/img/members/zhuyiwang.jpg" %}
       {% when "https://mujsh.github.io/xyz_CHANGE/members/bin-luo/" %}{% assign member_photo = "/assets/img/members/binluo.jpg" %}
       {% when "https://mujsh.github.io/xyz_CHANGE/members/zhaoqi-gao/" %}{% assign member_photo = "/assets/img/members/gzq.jpg" %}

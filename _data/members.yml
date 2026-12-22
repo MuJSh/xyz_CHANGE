@@ -22,17 +22,6 @@ pi:
       - "Machine learning"
 
 current:
-  - name: "Lin Li | 李琳"
-    role: "Postdoctoral Fellow"
-    affiliation: "Shandong University"
-    email: "linli@sdu.edu.cn"
-    initials: "LL"
-    photo: "assets/img/members/lin-li.jpg"
-    profile: "https://mujsh.github.io/xyz_CHANGE/members/lin-li/"
-    education:
-      - "2017–2022, PhD, Nanjing University of Information Science & Technology"
-      - "2013–2017, BS, Nanjing University of Information Science & Technology"
-
   - name: "Jingjing Ma | 马菁菁"
     role: "Financial Assistant"
     affiliation: "Shandong University"
@@ -106,6 +95,13 @@ current:
       - "2022-2026, BS, Chengdu University of Technology"
 
 alumni:
+  - name: "Lin Li"
+    name_zh: "李琳"
+    email: "linli@sdu.edu.cn"
+    role: "Postdoctoral Fellow in CHANGE, 2022–2026"
+    now: ""
+    profile: "https://mujsh.github.io/xyz_CHANGE/members/lin-li/"
+
   - name: "Xuanying Ji"
     name_zh: "吉烜莹"
     email: "jxy15668462325@163.com"
